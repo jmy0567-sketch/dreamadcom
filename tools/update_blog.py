@@ -14,6 +14,8 @@ RSS = "https://rss.blog.naver.com/dreamadcom_.xml"
 # LED 차량·스크린 글만 (택배차·갤러리아 등 다른 매체 글은 뺀다)
 KEEP = re.compile(r"LED|시위|유세|선거|전광판 차량|스크린|홍보차")
 SKIP_CAT = re.compile(r"택배|갤러리아|버스|엘리베이터|문자|비즈챗|이마트|방송")
+# 주최 측이 광고 사용을 거부한 행사 (12/4 국가보훈부 연락) — 홈페이지에 다시 올라오지 않게
+SKIP_TITLE = re.compile(r"보훈|제복근무자|포상식|파르나스")
 TARGETS = {"index.html": 6, "cases.html": 9}
 
 
@@ -24,7 +26,7 @@ def fetch():
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
         cat = (it.findtext("category") or "").replace("\xa0", " ")
-        if SKIP_CAT.search(cat) or not (KEEP.search(cat) or KEEP.search(title)):
+        if SKIP_CAT.search(cat) or SKIP_TITLE.search(title) or not (KEEP.search(cat) or KEEP.search(title)):
             continue
         link = re.sub(r"\?.*", "", it.findtext("link") or "")
         d = parsedate_to_datetime(it.findtext("pubDate"))
