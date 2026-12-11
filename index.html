@@ -73,6 +73,32 @@
     "itemListElement": [
      {
       "@type": "Offer",
+      "name": "1톤 양면 LED 홍보차 1일 대여 (6시간, 기사·유류비 포함)",
+      "price": 650000,
+      "priceCurrency": "KRW",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "price": 650000,
+       "priceCurrency": "KRW",
+       "unitText": "1일(6시간)",
+       "valueAddedTaxIncluded": false
+      },
+      "areaServed": {
+       "@type": "Country",
+       "name": "대한민국"
+      },
+      "seller": {
+       "@id": "https://jmy0567-sketch.github.io/dreamadcom/#business"
+      },
+      "url": "https://jmy0567-sketch.github.io/dreamadcom/double-sided-led-truck.html",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "1톤 양면 LED 홍보차 대여",
+       "url": "https://jmy0567-sketch.github.io/dreamadcom/double-sided-led-truck.html"
+      }
+     },
+     {
+      "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
        "name": "LED 홍보차 대여",
@@ -168,7 +194,8 @@
       }
      }
     ]
-   }
+   },
+   "priceRange": "1톤 양면 1일 65만 원부터 (부가세 별도)"
   },
   {
    "@type": "WebPage",
@@ -255,8 +282,22 @@
       "text": "일정이 정해지는 대로 빨리 연락 주실수록 원하는 차량을 확보하기 쉽습니다. 특히 선거철·축제 시즌에는 차량이 빨리 마감되니 미리 상담해 주세요."
      }
     },
-    {"@type": "Question", "name": "LED 차량 광고 견적을 받으려면 무엇을 알려 드리면 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "날짜와 운행 시간, 지역(차를 세울 곳이나 돌 동선), 원하는 차량(1톤 양면·3톤·5톤), 틀 영상이 준비됐는지 알려 주시면 바로 견적을 드립니다. 기본은 1일 6시간이고 기사 출장비와 유류비가 포함됩니다. 1톤 양면 차량은 1일 65만 원(부가세 별도)입니다. 3톤·5톤은 날짜·기간·장소에 따라 견적으로 안내합니다. 1599-3611"}},
-    {"@type": "Question", "name": "매장 오픈일에 맞춰 홍보차를 준비하려면 무엇을 확인해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "오픈 날짜와 시간, 차를 세울 자리나 돌 동선을 먼저 정해 주세요. 영상은 USB 파일로 주시면 출차 전에 담당자가 재생을 테스트합니다. 차량에 래핑이나 현수막을 붙이려면 디자인·시공 기간이 필요하니 일정을 더 일찍 알려 주세요. 1599-3611"}}
+    {
+     "@type": "Question",
+     "name": "LED 차량 광고 견적을 받으려면 무엇을 알려 드리면 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "날짜와 운행 시간, 지역(차를 세울 곳이나 돌 동선), 원하는 차량(1톤 양면·3톤·5톤), 틀 영상이 준비됐는지 알려 주시면 바로 견적을 드립니다. 기본은 1일 6시간이고 기사 출장비와 유류비가 포함됩니다. 1톤 양면 차량은 1일 65만 원(부가세 별도)입니다. 3톤·5톤은 날짜·기간·장소에 따라 견적으로 안내합니다. 1599-3611"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "매장 오픈일에 맞춰 홍보차를 준비하려면 무엇을 확인해야 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "오픈 날짜와 시간, 차를 세울 자리나 돌 동선을 먼저 정해 주세요. 영상은 USB 파일로 주시면 출차 전에 담당자가 재생을 테스트합니다. 차량에 래핑이나 현수막을 붙이려면 디자인·시공 기간이 필요하니 일정을 더 일찍 알려 주세요. 1599-3611"
+     }
+    }
    ]
   }
  ]
@@ -264,6 +305,17 @@
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d7ff3c'/%3E%3Ctext x='32' y='45' font-size='38' font-weight='900' text-anchor='middle' font-family='Arial' fill='%230d0f14'%3ED%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/style.css?v=1108c">
+<style>
+@media (max-width:560px){
+ .hero{min-height:auto}
+ .hero .wrap{padding-top:36px;padding-bottom:30px}
+ .hero h1{font-size:31px}
+ .hero .lead{font-size:15px;margin-bottom:14px}
+ .hero-actions{display:grid;grid-template-columns:1fr 1.45fr 1fr;gap:8px;margin-bottom:18px}
+ .hero-actions .btn{padding:13px 4px;font-size:15px;white-space:nowrap;justify-content:center}
+ .hero-actions .btn svg{display:none}
+}
+</style>
 </head>
 <body data-page="home">
 <header id="site-header" class="site-header">
@@ -289,9 +341,11 @@
       <span class="eyebrow">천안 자사 공장 직영 · 전국 배차</span>
       <h1><span class="h1-kw" style="display:block;font-size:.42em;font-weight:600;letter-spacing:.02em;opacity:.85;margin-bottom:.45em">LED 홍보차량 대여·제작</span>보여야 전달됩니다.<br><em>LED 화면을 싣고</em> 어디든 갑니다.</h1>
       <p class="lead">LED 홍보차 · 선거 유세차 · LED 시위차 · LED 스크린 대여까지.<br>차량을 직접 만드는 회사가 기사님과 함께 원하는 날, 원하는 곳으로 보내 드립니다.</p>
+      <p class="hero-price" style="margin:0 0 14px;font-size:clamp(17px,4.6vw,22px);font-weight:800;color:#fff;line-height:1.4"><span style="background:#d7ff3c;color:#111;padding:2px 8px;border-radius:6px">1톤 양면 1일(6시간) 65만 원부터</span> <span style="font-size:.78em;font-weight:600;color:#e5e8ee;white-space:nowrap">기사·유류비 포함 · 부가세 별도</span></p>
       <div class="hero-actions">
-        <a class="btn btn-call" href="tel:15993611"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>1599-3611 바로 전화</a>
-        <a class="btn btn-ghost" href="#services">어떤 차가 필요할까?</a>
+        <a class="btn btn-call" href="#contact">견적 문의</a>
+        <a class="btn btn-call" href="tel:15993611"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>전화 1599-3611</a>
+        <a class="btn btn-ghost" href="cases.html">사례 보기</a>
       </div>
       <div class="hero-badges">
         <span><b>2014년</b>부터 차량 렌털</span>
@@ -487,6 +541,17 @@
       <div class="proof reveal" style="margin-top:40px">
         <span>JYP 아티스트 앨범 홍보</span><span>KT위즈 야구 팬</span><span>K-POP 팬덤</span><span>MAP-O 마포 청년축제</span><span>선유도원축제 YDP 미디어아트 트럭</span><span>드라마 야외 촬영</span><span>지방선거 후보 캠프</span><span>노동조합 · 시민단체</span>
       </div>
+      <div class="reel-case" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:center;margin-top:40px">
+        <video controls preload="none" playsinline poster="assets/img/soyang-reel-cover.jpg" width="270" height="480" style="width:min(270px,70vw);height:auto;aspect-ratio:9/16;border-radius:16px;background:#111" aria-label="분양 현장 LED 홍보차 영상 (27초)">
+          <source src="https://raw.githubusercontent.com/jmy0567-sketch/arthall-homepage/main/assets/video/manyoung-led-soyang-reel.mp4" type="video/mp4">
+        </video>
+        <div style="max-width:420px">
+          <span class="kicker">VIDEO</span>
+          <h3 style="font-size:22px;font-weight:900;margin:6px 0 8px">분양 현장을 찾아가는 LED 홍보차</h3>
+          <p style="color:var(--muted);margin:0 0 12px">더 리치먼드 리버센트 소양 분양 현장 사례입니다. 재생 버튼을 누르면 영상(27초)이 나옵니다.</p>
+          <a href="https://blog.naver.com/dreamadcom_/224512327663" target="_blank" rel="noopener" style="font-weight:800">블로그 사례 글 보기 →</a>
+        </div>
+      </div>
       <p class="reveal" style="margin-top:28px;text-align:center"><a class="btn btn-call" href="cases.html">현장 사례 17곳 자세히 보기 →</a></p>
       <div class="sec-head reveal" style="margin-top:56px"><span class="kicker">BLOG</span><h3 style="font-size:26px;font-weight:900">네이버 블로그 최신 현장 글</h3></div>
       <!--BLOG-START-->
@@ -605,5 +670,6 @@
 <script src="assets/js/main.js?v=1117b"></script>
 <script type="text/javascript" src="//wcs.pstatic.net/wcslog.js"></script>
 <script type="text/javascript">if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "88f1dc14c3c978";if(window.wcs){wcs_do();}</script>
+<script>/* tap-count: 네이버 애널리틱스 페이지 분석에서 nt_tap=tel|sms|kakao|sms-form 주소로 집계 */(function(){function nt(k){try{if(!window.wcs||typeof wcs_do!=="function")return;var u=location.href,s=location.search;history.replaceState(history.state,"",location.pathname+(s?s+"&":"?")+"nt_tap="+k+location.hash);wcs_do();history.replaceState(history.state,"",u)}catch(e){}}document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";var k=/^tel:/i.test(h)?"tel":/^sms:/i.test(h)?"sms":/kakao\.com|kakao\.me/i.test(h)?"kakao":"";if(k)nt(k)},true);document.addEventListener("submit",function(e){if(e.target.classList&&e.target.classList.contains("quick-quote"))nt("sms-form")},true)})();</script>
 </body>
 </html>
