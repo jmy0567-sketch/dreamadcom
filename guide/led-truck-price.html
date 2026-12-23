@@ -310,8 +310,8 @@
   </div>
 </footer>
 <script src="../assets/js/main.js?v=1117b"></script>
-<script type="text/javascript" src="//wcs.pstatic.net/wcslog.js"></script>
-<script type="text/javascript">if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "88f1dc14c3c978";if(window.wcs){wcs_do();}</script>
-<script>/* tap-count v2: 네이버 애널리틱스 이벤트 wcs.event(카테고리, 버튼) — 애널리틱스 > 이벤트 메뉴에서 집계 */(function(){if(window.__ntTap)return;window.__ntTap=1;var C="LED";function nt(k){try{if(window.wcs&&typeof wcs.event==="function")wcs.event(C,k)}catch(e){}}document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";var k=/^tel:/i.test(h)?"tel":/^sms:/i.test(h)?"sms":/kakao\.com|kakao\.me/i.test(h)?"kakao":"";if(k)nt(k)},true);document.addEventListener("submit",function(e){if(e.target.classList&&e.target.classList.contains("quick-quote"))nt("smsform")},true)})();</script>
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">/* 네이버 검색광고 전환추적(공통키) + 네이버 애널리틱스 */if(!wcs_add) var wcs_add = {};var NAD_KEY="s_1f161a5dcb95",NA_KEY="88f1dc14c3c978";if(window.wcs){wcs_add["wa"]=NAD_KEY;wcs.inflow("jmy0567-sketch.github.io/dreamadcom");wcs_do();wcs_add["wa"]=NA_KEY;wcs_do();}function nadLead(k){var t={tel:"custom001",sms:"custom002",kakao:"custom003",smsform:"lead"}[k];if(!t||!window.wcs||typeof wcs.trans!=="function")return;var prev=wcs_add["wa"];try{wcs_add["wa"]=NAD_KEY;wcs.trans({type:t})}catch(e){}finally{wcs_add["wa"]=prev}}</script>
+<script>/* tap-count v2: 네이버 애널리틱스 이벤트 wcs.event(카테고리, 버튼) — 애널리틱스 > 이벤트 메뉴에서 집계 */(function(){if(window.__ntTap)return;window.__ntTap=1;var C="LED";function nt(k){try{if(window.wcs&&typeof wcs.event==="function")wcs.event(C,k)}catch(e){}if(typeof nadLead==="function")nadLead(k)}document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";var k=/^tel:/i.test(h)?"tel":/^sms:/i.test(h)?"sms":/kakao\.com|kakao\.me/i.test(h)?"kakao":"";if(k)nt(k)},true);document.addEventListener("submit",function(e){if(e.target.classList&&e.target.classList.contains("quick-quote"))nt("smsform")},true)})();</script>
 </body>
 </html>
