@@ -333,14 +333,17 @@ section { padding: 96px 0; }
 .mobile-bar { display: none; }
 @media (max-width: 1080px) {
   .mobile-bar {
-    display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px;
+    display: grid; grid-template-columns: 1fr; gap: 8px;
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
     padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
     background: rgba(13,15,20,.96); border-top: 1px solid rgba(255,255,255,.1);
   }
   .mobile-bar a { display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 12px; font-weight: 800; font-size: 17px; }
   .mobile-bar .m-call { background: var(--red); color: #fff; }
-  .mobile-bar .m-sms { background: var(--lime); color: var(--ink); }
+  .mobile-bar .m-call { height: auto; min-height: 58px; padding: 8px 16px; justify-content: flex-start; }
+  .mobile-bar .mq-w { display: flex; flex-direction: column; line-height: 1.25; text-align: left; }
+  .mobile-bar .mq-w small { font-size: 12px; font-weight: 600; opacity: .85; }
+  .mobile-bar .mq-w b { font-size: 16px; font-weight: 800; }
   .mobile-bar svg { width: 20px; height: 20px; }
 }
 .float-call {
@@ -456,3 +459,15 @@ section { padding: 96px 0; }
 .photo-row .wide img { aspect-ratio: 16/8; }
 .photo-row.two { grid-template-columns: 1fr 1fr; }
 @media (max-width: 720px) { .photo-row { grid-template-columns: 1fr 1fr; } .photo-row .wide { grid-column: span 2; } }
+
+/* 12/27 질문 모양 전화 버튼 · 견적 비교표 */
+.askq { margin: 26px 0 0; text-align: center; }
+.askq a { display: inline-flex; flex-direction: column; gap: 2px; padding: 12px 22px; border-radius: 14px; border: 2px solid var(--red); color: inherit; text-decoration: none; }
+.askq a small { font-size: 12px; opacity: .75; font-weight: 600; }
+.askq a b { font-size: 17px; font-weight: 800; }
+.sec-dark .askq a, .cta-band .askq a { border-color: var(--lime); }
+.pick6 { width: 100%; border-collapse: collapse; font-size: 15px; background: #fff; border-radius: 14px; overflow: hidden; }
+.pick6 th, .pick6 td { padding: 14px 14px; border-bottom: 1px solid #e6e8ec; text-align: left; vertical-align: top; }
+.pick6 th { width: 40%; font-weight: 700; }
+.pick6 thead th, .pick6 thead td { background: #111; color: #fff; font-size: 13px; }
+.updated { margin-top: 18px; font-size: 13px; opacity: .7; text-align: center; }

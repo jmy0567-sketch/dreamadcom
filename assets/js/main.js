@@ -97,7 +97,7 @@
       if (sd === "two" && car.indexOf("양면") < 0) why += " 양쪽으로 보여야 하면 양면형도 함께 상담해 드립니다.";
       var txt = f.elements.people.selectedOptions[0].text + " · " + f.elements.place.selectedOptions[0].text;
       out.innerHTML = "<b>추천: " + car + "</b><p>" + why + "</p>" +
-        '<div class="cf-actions"><a class="btn btn-call" href="' + smsLink("[드림애드컴 견적 문의]\n추천 차량: " + car + "\n인원·장소: " + txt + "\n날짜·기간: \n장소 주소: ") + '">이 차로 문자 견적</a>' +
+        '<div class="cf-actions"><a class="btn btn-call" href="' + TEL_LINK + '">이 차로 전화 견적</a>' +
         '<a class="btn btn-ghost" href="' + link + '">차량 자세히</a></div>';
       out.hidden = false;
     });
@@ -107,9 +107,14 @@
   var bar = document.createElement("div");
   bar.className = "mobile-bar";
   bar.innerHTML =
-    '<a class="m-call" href="' + TEL_LINK + '">' + ICON_PHONE + " 전화 상담 " + TEL + "</a>" +
-    '<a class="m-sms" href="' + smsLink("[견적 문의]\n날짜·기간: \n장소: \n용도: ") + '">' + ICON_MSG + " 문자 문의</a>";
+    '<a class="m-call" href="' + TEL_LINK + '">' + ICON_PHONE + '<span class="mq-w"><small>전화로 묻기 · ' + TEL + '</small><b class="mq">' + (document.body.getAttribute("data-q") || "우리 행사 날짜에 배차되나요?") + "</b></span></a>";
   document.body.appendChild(bar);
+  // 12/27 보고 있는 칸의 질문으로 문구 바꾸기(풍년제사식)
+  var mq = bar.querySelector(".mq");
+  if (mq && "IntersectionObserver" in window) {
+    var qio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && e.target.dataset.q) mq.textContent = e.target.dataset.q; }); }, { rootMargin: "-45% 0px -45% 0px" });
+    document.querySelectorAll("[data-q]").forEach(function (x) { if (x !== document.body) qio.observe(x); });
+  }
   var fl = document.createElement("a");
   fl.className = "float-call";
   fl.href = TEL_LINK;
