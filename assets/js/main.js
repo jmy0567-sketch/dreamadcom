@@ -13,7 +13,7 @@
     ["protest.html", "LED 시위차", "protest"],
     ["screen.html", "LED 스크린 대여", "screen"],
     ["index.html#cases", "현장 사례", "cases"],
-    ["index.html#contact", "견적 문의", "contact"]
+    ["index.html#contact", "상담 요청", "contact"]
   ];
 
   var header = document.getElementById("site-header");
@@ -74,7 +74,7 @@
         var c = l.querySelector("input,select,textarea");
         return (l.firstChild.textContent || "").trim() + ": " + (c ? (c.value || "").trim() : "");
       });
-      location.href = smsLink("[드림애드컴 견적 문의]\n" + lines.join("\n"));
+      location.href = smsLink("[드림애드컴 상담 요청]\n" + lines.join("\n"));
     });
   });
 
@@ -97,7 +97,7 @@
       if (sd === "two" && car.indexOf("양면") < 0) why += " 양쪽으로 보여야 하면 양면형도 함께 상담해 드립니다.";
       var txt = f.elements.people.selectedOptions[0].text + " · " + f.elements.place.selectedOptions[0].text;
       out.innerHTML = "<b>추천: " + car + "</b><p>" + why + "</p>" +
-        '<div class="cf-actions"><a class="btn btn-call" href="' + TEL_LINK + '">이 차로 전화 견적</a>' +
+        '<div class="cf-actions"><a class="btn btn-call" href="' + TEL_LINK + '">이 차로 전화 상담</a>' +
         '<a class="btn btn-ghost" href="' + link + '">차량 자세히</a></div>';
       out.hidden = false;
     });
